@@ -1,6 +1,6 @@
 {
     "channel_title":  "Hansius Update-Kanal",
-    "latest":  "checkpoint-41-ai-followup-economy-and-nations",
+    "latest":  "checkpoint-42-multicore-sim-turbo-and-flatgrid",
     "engine":  {
                    "id":  "engine-v4.3",
                    "exe_rel":  "Hansius_Engine.exe",
@@ -13,6 +13,17 @@
                              ]
                },
     "versions":  [
+                     {
+                         "id":  "checkpoint-42-multicore-sim-turbo-and-flatgrid",
+                         "title":  "Checkpoint 42 — Multicore-Turbo \u0026 Flaches Weltgitter (4x schnellere Simulation)",
+                         "date":  "2026-11-29",
+                         "notes":  "100 % identisches Spielverhalten wie Checkpoint 41, aber massiv beschleunigt: Flaches 22-MB-Weltgitter, parallele Mehrkern-Wegfindung und fein aufgeteilte KI senken die Rechenzeit im Krieg von ~125 ms auf unter 30 ms pro Tick.",
+                         "sha256":  "bd1263c23e360361d76323e08c2f8911a5e242ae225535fcd2a567fa790e5d3e",
+                         "size":  9195979,
+                         "parts":  [
+                                       "https://raw.githubusercontent.com/Reonee/hansius-updates/checkpoint-42-multicore-sim-turbo-and-flatgrid/game_00.enc"
+                                   ]
+                     },
                      {
                          "id":  "checkpoint-41-ai-followup-economy-and-nations",
                          "title":  "Checkpoint 41 - AI Overhaul, Frontline Follow-Up, War Economy \u0026 10 European Nations",
