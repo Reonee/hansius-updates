@@ -1,6 +1,6 @@
 {
     "channel_title":  "Hansius Update-Kanal",
-    "latest":  "checkpoint-43-waitfree-gpu-teardrops-and-igpu-profiles",
+    "latest":  "checkpoint-44-14th-army-southfront-and-radio-c2",
     "engine":  {
                    "id":  "engine-v4.3",
                    "exe_rel":  "Hansius_Engine.exe",
@@ -13,6 +13,17 @@
                              ]
                },
     "versions":  [
+                     {
+                         "id":  "checkpoint-44-14th-army-southfront-and-radio-c2",
+                         "title":  "Checkpoint 44 — 14. Armee Südfront Polen \u0026 2-Stufen-Funkführung",
+                         "date":  "2026-11-30",
+                         "notes":  "Aufgeräumte Gefechtskarte ohne gelbe Kurier-Kugeln mit klarer 2-Stufen-Funklogik (Funkverbindung intakt vs. Funkstille) sowie historisch geschlossener Südfront gegen Polen entlang Mähren und der Nordslowakei unter der 14. Armee (Generaloberst List).",
+                         "sha256":  "3ea4068c0769ba5ba71b3e91c46db4d07b86aea4df64f7561e1aae561603a7bd",
+                         "size":  9248175,
+                         "parts":  [
+                                       "https://raw.githubusercontent.com/Reonee/hansius-updates/checkpoint-44-14th-army-southfront-and-radio-c2/game_00.enc"
+                                   ]
+                     },
                      {
                          "id":  "checkpoint-43-waitfree-gpu-teardrops-and-igpu-profiles",
                          "title":  "Checkpoint 43 — Verzögerungsfreie Grafik, Tropfen-Gefechte \u0026 Laptop-Profile",
