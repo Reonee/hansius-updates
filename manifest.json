@@ -1,6 +1,6 @@
 {
     "channel_title":  "Hansius Update-Kanal",
-    "latest":  "checkpoint-47-city-district-factories-and-rail-evacuation",
+    "latest":  "checkpoint-48-arsenal-8-equipments-and-ersatz-stockpiles",
     "engine":  {
                    "id":  "engine-v4.3",
                    "exe_rel":  "Hansius_Engine.exe",
@@ -13,6 +13,17 @@
                              ]
                },
     "versions":  [
+                     {
+                         "id":  "checkpoint-48-arsenal-8-equipments-and-ersatz-stockpiles",
+                         "title":  "Checkpoint 48 — Heereszeugamt, 8 Rüstungsgüter \u0026 1A-/Behelfsgerät",
+                         "date":  "2026-11-30",
+                         "notes":  "Einzelerfassung aller 8 Rüstungsgüter vom Karabiner über LKW und Pak bis zum Funkgerät: Kontingente, Dringlichkeitsstufen, Ersatzstoff-Fertigung und ausbaubare Heereszeugämter mit getrennten Beständen für 1A-Standardgerät (Stahlgrün) und Behelfsgerät (Bernstein) samt vorrangiger Zuteilung an Schwerpunkt-Armeen.",
+                         "sha256":  "4044fc73b2a8fc1f3a88a76f11df02f36a8e507514a6d70e57ed014336feda34",
+                         "size":  9661711,
+                         "parts":  [
+                                       "https://raw.githubusercontent.com/Reonee/hansius-updates/checkpoint-48-arsenal-8-equipments-and-ersatz-stockpiles/game_00.enc"
+                                   ]
+                     },
                      {
                          "id":  "checkpoint-47-city-district-factories-and-rail-evacuation",
                          "title":  "Checkpoint 47 — Stadtteil-Fabriken (10x-Skala), Produktionslinien \u0026 Bahnevakuierung",
