@@ -1,6 +1,6 @@
 {
     "channel_title":  "Hansius Update-Kanal",
-    "latest":  "checkpoint-49-historical-ai-war-economy-and-balance",
+    "latest":  "checkpoint-50-dynamics-ai-and-map-polish",
     "engine":  {
                    "id":  "engine-v4.3",
                    "exe_rel":  "Hansius_Engine.exe",
@@ -13,6 +13,17 @@
                              ]
                },
     "versions":  [
+                     {
+                         "id":  "checkpoint-50-dynamics-ai-and-map-polish",
+                         "title":  "Checkpoint 50 — Tiefen-Audit: Dynamik, KI, OOB, 3D-Karte \u0026 Altlasten-Bereinigung",
+                         "date":  "2026-11-30",
+                         "notes":  "Großes Qualitäts- und Mechanik-Update nach End-to-End-Tiefenprüfung: Vollständige Abschaffung des Legacy-IK-Sparbuchs zugunsten echter Bausektor-Stahlflüsse, Fix des Fabriken-Stillstands kleiner Mächte \u0026 Italiens, echter Panzerwerk-Bonus, saubere 4-Stufen-OOB ohne Start-Warnbanner (inkl. 14. Armee), neutrales Benelux mit historischem Sitzkrieg \u0026 Fall Gelb, Anti-Bunker-KI, Behebung von Startbahn-Bunker- \u0026 Binnensee-Zoom-Artefakten, neue Stahl-/Hydrierwerk-Meshes, bereinigte Mapmode-Legende \u0026 Inspektoren sowie korrigierte Release-Versionsanzeige.",
+                         "sha256":  "b18891a3d923c8311714bf3825ffb3283219f3716fcfa957d9184c203ca1db93",
+                         "size":  9783166,
+                         "parts":  [
+                                       "https://raw.githubusercontent.com/Reonee/hansius-updates/checkpoint-50-dynamics-ai-and-map-polish/game_00.enc"
+                                   ]
+                     },
                      {
                          "id":  "checkpoint-49-historical-ai-war-economy-and-balance",
                          "title":  "Checkpoint 49 — Historische KI-Kriegswirtschaft, Krisenreaktion \u0026 Feinschliff",
