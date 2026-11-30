@@ -1,6 +1,6 @@
 {
     "channel_title":  "Hansius Update-Kanal",
-    "latest":  "checkpoint-46-raw-industry-fuel-and-trade-corridors",
+    "latest":  "checkpoint-47-city-district-factories-and-rail-evacuation",
     "engine":  {
                    "id":  "engine-v4.3",
                    "exe_rel":  "Hansius_Engine.exe",
@@ -13,6 +13,17 @@
                              ]
                },
     "versions":  [
+                     {
+                         "id":  "checkpoint-47-city-district-factories-and-rail-evacuation",
+                         "title":  "Checkpoint 47 — Stadtteil-Fabriken (10x-Skala), Produktionslinien \u0026 Bahnevakuierung",
+                         "date":  "2026-11-30",
+                         "notes":  "Verzehnfachte Fabrikzahl (~100 im Deutschen Reich), real verteilt auf städtische 1-km²-Hexes: Kompakte Produktionslinien-Karten mit Farbstatus, Live-Aufleuchten der zugewiesenen Werke auf der Karte beim Überfahren, Ausfall einzelner Fabriken bei Gebietsverlust und Verlegung gefährdeter Werke per Bahn ins Hinterland.",
+                         "sha256":  "1e5c57f4b8887b2fa6a0b833f1f3dd0f07cf328f13b9b42e075bf3b253b8dea4",
+                         "size":  9594333,
+                         "parts":  [
+                                       "https://raw.githubusercontent.com/Reonee/hansius-updates/checkpoint-47-city-district-factories-and-rail-evacuation/game_00.enc"
+                                   ]
+                     },
                      {
                          "id":  "checkpoint-46-raw-industry-fuel-and-trade-corridors",
                          "title":  "Checkpoint 46 — Reviere, Hydrierwerke, Truppen-Treibstoff \u0026 Handelskorridore",
