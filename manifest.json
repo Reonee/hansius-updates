@@ -1,6 +1,6 @@
 {
   "channel_title": "Hansius Update-Kanal",
-  "latest": "preAlpha-0.1.1",
+  "latest": "preAlpha-0.2.0",
   "engine": {
     "id": "engine-v4.3",
     "exe_rel": "Hansius_Engine.exe",
@@ -13,6 +13,17 @@
     ]
   },
   "versions": [
+    {
+      "id": "preAlpha-0.2.0",
+      "title": "preAlpha 0.2.0 — Design Wave 1: Lagetisch, 4-Tab-Wirtschaft, Seeherrschaft & Kessel",
+      "date": "2026-12-02",
+      "notes": "Meilenstein preAlpha 0.2.0 (Design Wave 1 komplett, DES-S0..DES-S5): 6x4-Regional-Culling, Eichenholz/Pergament-Lagetisch & 22-kHz-Audio-Bus, Sept.-1939-Generalstabsdossier mit 60-Tage-Trendkurven, Krisenbänder & Top-2-Kausalinspektor, 4-Tab-Wirtschaftsakte mit Engpass-Anzeige, Werksumrüstung & Bahnevakuierung, Seezonen/Meerengen/Küstenwerften/Konvoikrieg & Amphibische Landungen, Wachsstift-Schwerpunktpfeile, Vorwärtsdepots, hex-exakte Kessel-BFS, endliche Generäle & Gefechtsblatt (Save/Replay v11).",
+      "sha256": "eda01a10c45e9e0c6d301649b9fd8528d5f215f66ec5f74de17fe05c5510ed17",
+      "size": 10431889,
+      "parts": [
+        "https://raw.githubusercontent.com/Reonee/hansius-updates/preAlpha-0.2.0/game_00.enc"
+      ]
+    },
     {
       "id": "preAlpha-0.1.1",
       "title": "preAlpha 0.1.1 — Engineering-OS, RON-Architektur & Ehrliche Kriegswirtschaft",
