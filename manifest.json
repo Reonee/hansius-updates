@@ -1,6 +1,6 @@
 {
   "channel_title": "Hansius Update-Kanal",
-  "latest": "preAlpha-0.2.0",
+  "latest": "preAlpha-0.2.1",
   "engine": {
     "id": "engine-v4.3",
     "exe_rel": "Hansius_Engine.exe",
@@ -13,6 +13,17 @@
     ]
   },
   "versions": [
+    {
+      "id": "preAlpha-0.2.1",
+      "title": "preAlpha 0.2.1 — POL-W1a: Geschlossene See-/Depot-/Offiziers-Mechanik & Lagetisch-UX",
+      "date": "2026-12-04",
+      "notes": "Meilenstein preAlpha 0.2.1 (POL-W1a / SPEC-001, S1..S4): Pure-Move-Modulschnitt, ehrliche 1..9-Seezonen-Teilung & Meerengen-/Landungsregeln ohne Gratis-Teleport, Kapitulations-Cleanup ohne Geisterqueues, geschlossene Vorwärtsdepot-Logistik (PlanStagingState mit Rückerstattung & karten-/frontbreitenskalierter Kulmination), aktive Offiziers-Sterne (★1..★5) mit +40‰ Stabsübergabe-Reorg & transitivem Heeresgruppen-Schock, offener XXXXX-Inspektor mit Abberufung, Hafen-Gating/Vorschau für Seelandungen & Krisenband-Routing (Save/Replay v12).",
+      "sha256": "915928f7d96a337649e5a17f22e00aef94cca7a6de9438e2908361c595f2908e",
+      "size": 10489749,
+      "parts": [
+        "https://raw.githubusercontent.com/Reonee/hansius-updates/preAlpha-0.2.1/game_00.enc"
+      ]
+    },
     {
       "id": "preAlpha-0.2.0",
       "title": "preAlpha 0.2.0 — Design Wave 1: Lagetisch, 4-Tab-Wirtschaft, Seeherrschaft & Kessel",
