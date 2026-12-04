@@ -1,6 +1,6 @@
 {
   "channel_title": "Hansius Update-Kanal",
-  "latest": "preAlpha-0.2.1",
+  "latest": "preAlpha-0.2.2",
   "engine": {
     "id": "engine-v4.3",
     "exe_rel": "Hansius_Engine.exe",
@@ -13,6 +13,17 @@
     ]
   },
   "versions": [
+    {
+      "id": "preAlpha-0.2.2",
+      "title": "preAlpha 0.2.2 — POL-W1b: Marine-/Offiziers-KI, 720t-Sitzkrieg-Wirtschaft & <20ms-Performance",
+      "date": "2026-12-05",
+      "notes": "Meilenstein preAlpha 0.2.2 (POL-W1b / SPEC-002, S1..S4, Stabilisierungswelle POL-W1 komplett): Split-Radar = 0 & Known-Debt = 0, volle FOW-sichere Wave-1-KI für Küstenwerften, U-Boot-/Geleitschutz-Seezonen, amphibische Seelandungen & Offiziersbesetzung (Save/Replay v13), stabilisierte 720t-Sitzkrieg-Industrie ohne SIGINT-Panikevakuierungen (0 Kraftstoffverbrauch stehender Infanterie, Rohstoff-/Munitions-Pacing & Reserve-Linienbündelung), isomorphe <20ms-Kessel-BFS-Parallelisierung (p50 ~12.8 ms bei 8T Full-AI), statischer GPU-Wasser-LUT mit sea_zone_packed[10]-Uniform (0 Dirty-Rows bei See-Pulsen) & 1-RPC-Schlachtplan-Snapping.",
+      "sha256": "bdcfc0aac6051a2877528b3b16cafaa96ef68d2774429d8e753ae088675338fa",
+      "size": 10563956,
+      "parts": [
+        "https://raw.githubusercontent.com/Reonee/hansius-updates/preAlpha-0.2.2/game_00.enc"
+      ]
+    },
     {
       "id": "preAlpha-0.2.1",
       "title": "preAlpha 0.2.1 — POL-W1a: Geschlossene See-/Depot-/Offiziers-Mechanik & Lagetisch-UX",
