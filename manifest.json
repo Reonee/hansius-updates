@@ -1,6 +1,6 @@
 {
   "channel_title": "Hansius Update-Kanal",
-  "latest": "preAlpha-0.2.2",
+  "latest": "preAlpha-0.2.3",
   "engine": {
     "id": "engine-v4.3",
     "exe_rel": "Hansius_Engine.exe",
@@ -13,6 +13,17 @@
     ]
   },
   "versions": [
+    {
+      "id": "preAlpha-0.2.3",
+      "title": "preAlpha 0.2.3 — POL-W1c: Amphibische Triade, See-/FoW-Ehrlichkeit, Kulmination, Lagetisch-SSoT & <17ms-Performance",
+      "date": "2026-12-10",
+      "notes": "Meilenstein preAlpha 0.2.3 (POL-W1c / SPEC-003, S1..S4, True Wave-1 Closure): Subdividierte XX+3xIII-Seelandungen ohne Umbrella-Snapback, ehrliche Seezonen-Geografie (Narvik/Murmansk -> Nordsee, Adria -> Östl. Mittelmeer), 1-Ufer-Meerengensperre & zonenweise Eskorten-/Tonnage-Erhaltung, strikte FoW-Seezonen-Maskierung & voller v14-Save/Replay-Hash, origin_mid-Operationskulmination & Gefechts-Decay, historische ★1..★5-Generäle inkl. Reserve-/Unterstützer-Wirkung, behobener SteelMill-Kohle-Deadlock (720t Vital-Checks grün) sowie Weserübung-/BEF-KI-Landungen, eigenständiges XXXX-Armee-Routing, echte Krisen-Runways/Kesselzähler, FoW-saubere Fernschreiber-Meldungen, kanonische GPU-Seezonengrenzen & bitgenau isomorphe <17ms-Performance (8T p50 ~13.4–15.0 ms Standard / ~16.3 ms Full-AI).",
+      "sha256": "54bad2110369edfb5c7af37a2a364f5e492abe6fe2101f1cea5afaeedba2dbb0",
+      "size": 10603944,
+      "parts": [
+        "https://raw.githubusercontent.com/Reonee/hansius-updates/preAlpha-0.2.3/game_00.enc"
+      ]
+    },
     {
       "id": "preAlpha-0.2.2",
       "title": "preAlpha 0.2.2 — POL-W1b: Marine-/Offiziers-KI, 720t-Sitzkrieg-Wirtschaft & <20ms-Performance",
