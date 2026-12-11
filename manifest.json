@@ -1,6 +1,6 @@
 {
   "channel_title": "Hansius Update-Kanal",
-  "latest": "preAlpha-0.2.3",
+  "latest": "preAlpha-0.3.0",
   "engine": {
     "id": "engine-v4.3",
     "exe_rel": "Hansius_Engine.exe",
@@ -13,6 +13,17 @@
     ]
   },
   "versions": [
+    {
+      "id": "preAlpha-0.3.0",
+      "title": "preAlpha 0.3.0 — HoI4-Kriegswirtschafts-Zwilling, Nordafrika/Diplomatie & Taktische Führung",
+      "date": "2026-12-11",
+      "notes": "Meilenstein preAlpha 0.3.0 (Wellen A–C / SPEC-004..SPEC-006): Event-/FoW-Kartensync (`EUR1939L`), >=20% strategisches Zoom-LOD, gedimmte Angriffspfeile & Einzel-Drawer-Ausschluss, souveränes DEN/NOR, SPA & Nordafrika sowie korrigierte GRE/TUR-Thrakien-Grenze, Rechtsklick-Diplomatie (PARCHMENT_DOSSIER) mit FoW-Kapazitätsspannen, GER-exklusiver POL-Garantie & dynamischer Ostpolen-Teilung, 60-Stufen-Wehrpflichtregler, schmaler linker HoI4-Bau-/Produktions-Zwilling (15er-Ziv-Reihenschlange mit Pause & stillem Stahl/Kohle-Bedarf, ~10% gewichtetem Regions-Spawning, Geister-Fabriken, Efficiency Cap & 9:10-Ressourcengesetz inkl. KI-Parität), Marquee- & OOB-Mehrfachauswahl (XX+III) mit Auto-Deselect-Schutzschild, Landweg-geprüfte Rechtsklick-Befehle mit Frontplan-Auto-Fallback, 1-Klick-OOB-Gliederung (XX-Elternteilung) sowie konservierender Kader-III-Nachwuchs & <=3-Hex-Konsolidierung (Save/Replay v17, 8T p50 ~8.6 ms).",
+      "sha256": "2a1e99950f8a3c1a469e90dd4e99e576b48102fd1a9ee2a95f091c0ff4b3a97d",
+      "size": 10982747,
+      "parts": [
+        "https://raw.githubusercontent.com/Reonee/hansius-updates/preAlpha-0.3.0/game_00.enc"
+      ]
+    },
     {
       "id": "preAlpha-0.2.3",
       "title": "preAlpha 0.2.3 — POL-W1c: Amphibische Triade, See-/FoW-Ehrlichkeit, Kulmination, Lagetisch-SSoT & <17ms-Performance",
