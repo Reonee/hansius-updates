@@ -1,6 +1,6 @@
 {
   "channel_title": "Hansius Update-Kanal",
-  "latest": "preAlpha-0.3.1",
+  "latest": "preAlpha-0.3.2",
   "engine": {
     "id": "engine-v4.3",
     "exe_rel": "Hansius_Engine.exe",
@@ -13,6 +13,17 @@
     ]
   },
   "versions": [
+    {
+      "id": "preAlpha-0.3.2",
+      "title": "preAlpha 0.3.2 — Kausal-Röntgen Browser-Cockpit (F10/Shift+F10) & <4KB Agent-Forensik",
+      "date": "2026-12-21",
+      "notes": "Meilenstein preAlpha 0.3.2 (SPEC-013, 3/3 Slices): Read-Only-Kausal-Engine in sim_core::diagnostics (16 erhaltene Flussknoten, Top-6 CausalChain-Ursachen-Ranker, OOB/Frontplan-Blocker, FoW-vs.-Realitäts-Vergleich & automatische Zeitstrahl-Wendepunkte bei 0 ms Tick-Overhead und unverändertem state_hash), 100% offlinefähiges interaktives HTML5/SVG-Browser-Cockpit (5-stufiges Sankey-Flussdiagramm mit Klick-Isolierung, KI- & Front-Röntgen, synchronisierte Zeitreihen mit Keyframe-Slider & 1-Klick-Agent-Dossier-Export <4 KB), Headless-CLI `sim_cli xray` (--save | --replay | --ticks) sowie lockfreier Worker-Thread-Export im Spiel via F10 (FoW-ehrlich), Shift+F10 (Allwissend/Dev) und automatische Einbettung in F12-Diagnose-Bundles.",
+      "sha256": "53dea8f1d8db913bdd90b39cbfec0333c8cf9e7721a7d3b8745376d8ef3baaee",
+      "size": 11609698,
+      "parts": [
+        "https://raw.githubusercontent.com/Reonee/hansius-updates/preAlpha-0.3.2/game_00.enc"
+      ]
+    },
     {
       "id": "preAlpha-0.3.1",
       "title": "preAlpha 0.3.1 — 6-Wellen-Master-Cleanup: 1280x720-Lagetisch, 1080t-Bereitschaft, FoW-Abriegelung & Wave-6-Guard",
