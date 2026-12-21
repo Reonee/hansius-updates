@@ -1,6 +1,6 @@
 {
   "channel_title": "Hansius Update-Kanal",
-  "latest": "preAlpha-0.3.0",
+  "latest": "preAlpha-0.3.1",
   "engine": {
     "id": "engine-v4.3",
     "exe_rel": "Hansius_Engine.exe",
@@ -13,6 +13,17 @@
     ]
   },
   "versions": [
+    {
+      "id": "preAlpha-0.3.1",
+      "title": "preAlpha 0.3.1 — 6-Wellen-Master-Cleanup: 1280x720-Lagetisch, 1080t-Bereitschaft, FoW-Abriegelung & Wave-6-Guard",
+      "date": "2026-12-21",
+      "notes": "Meilenstein preAlpha 0.3.1 (CLN-W1..CLN-W6 / SPEC-007..SPEC-012 + Pipeline-3-Audit, 24/24 Slices): Kamerainvariantes Save/Replay FORMAT_VERSION=18, neuer EUR1939M-Rastercache (12 aktive Nationen, 27+ diplomatische Länder, Rif-Kontinuität >=35°N & Maritsa-Grenze), strikte Rohstoff-/Lend-Lease-/Kader-Erhaltung & isomorpher O(U)-Kader-Scan, vollständige 11-Punkt-FactionKnowledgeState-FoW-Abriegelung über sim_core::ai und godot_bridge, verifizierte 1080-Tick-Epoch-3-Bereitschaft (Sitzkrieg-Disziplin, aktives Weserübung, 0 Friedens-Evakuierungen), 1280x720-Lagetisch-Chrome mit HoI4-1..N-Fabrikboxen, Efficiency-Cap-Skala, 2-Klick-Kriegsbestätigung & asynchronen Paused-Receipts, via .gdshaderinc verschlankte GPU-Shader (<500L) ohne FoW-/Minimap-Leaks, gehärteter Streaming-Launcher (HTTP 200, Timeouts, HTTPS-Downgrade-Schutz, Pre-HMAC-Verifikation) sowie permanent aktivierter Default-Wave-6-Guard (0 Fehler, 0 Warnungen, 0 Split-Radar).",
+      "sha256": "b0023c6b019ab0156c4ecb247fa039be5843bce3f938a544d9e7c7102ba37068",
+      "size": 11321283,
+      "parts": [
+        "https://raw.githubusercontent.com/Reonee/hansius-updates/preAlpha-0.3.1/game_00.enc"
+      ]
+    },
     {
       "id": "preAlpha-0.3.0",
       "title": "preAlpha 0.3.0 — HoI4-Kriegswirtschafts-Zwilling, Nordafrika/Diplomatie & Taktische Führung",
